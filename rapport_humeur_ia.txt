@@ -1,0 +1,19 @@
+=== RAPPORT D'ANALYSE DE SENTIMENTS IA ===
+
+1. [😐 Neutre] Resizing windows on macOS Tahoe – the saga continues (noheger.at) (Polarite: 0.00)
+2. [😐 Neutre] MMAcevedo aka Lena by qntm (qntm.org) (Polarite: 0.00)
+3. [😐 Neutre] MinIO repository is no longer maintained (github.com/minio) (Polarite: 0.00)
+4. [😐 Neutre] GPT‑5.3‑Codex‑Spark (openai.com) (Polarite: 0.00)
+5. [😐 Neutre] Gemini 3 Deep Think (blog.google) (Polarite: 0.00)
+6. [😟 Negatif] Skip the Tips: A game to select "No Tip" but dark patterns try to stop you (skipthe.tips) (Polarite: -0.28)
+7. [😐 Neutre] Ring owners are returning their cameras (msn.com) (Polarite: 0.00)
+8. [😐 Neutre] An AI agent published a hit piece on me (theshamblog.com) (Polarite: 0.00)
+9. [😐 Neutre] Asimov (YC W26) Is Hiring (Polarite: 0.00)
+10. [😐 Neutre] AWS Adds support for nested virtualization (github.com/aws) (Polarite: 0.00)
+11. [😐 Neutre] Tell HN: Ralph Giles has died (Xiph.org| Rust@Mozilla | Ghostscript) (Polarite: 0.00)
+12. [😐 Neutre] We interfaced single-threaded C++ with multi-threaded Rust (antithesis.com) (Polarite: 0.00)
+13. [😐 Neutre] Polis: Open-source platform for large-scale civic deliberation (pol.is) (Polarite: 0.00)
+14. [😐 Neutre] My Grandma Was a Fed – Lessons from Digitizing Hours of Childhood (sampatt.com) (Polarite: 0.00)
+15. [😐 Neutre] Improving 15 LLMs at Coding in One Afternoon. Only the Harness Changed (can.ac) (Polarite: 0.00)
+
+Bilan : 0 Positifs, 14 Neutres, 1 Negatifs.
